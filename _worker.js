@@ -33,7 +33,7 @@ const directDomains = [
 ];
 
 // 默认优选IP来源URL
-const defaultIPURL = 'https://raw.githubusercontent.com/qwer-search/bestip/refs/heads/main/kejilandbestip.txt';
+const defaultIPURL = 'https://raw.githubusercontent.com/Samion1/tw/main/lok-bestip.txt';
 
 // UUID验证
 function isValidUUID(str) {
